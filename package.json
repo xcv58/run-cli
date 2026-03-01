@@ -20,7 +20,25 @@
       "title": "Run CLI",
       "subtitle": "Run CLI command (selected text or clipboard)",
       "description": "Run CLI command from selected text directly or clipboard",
-      "mode": "no-view"
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "command",
+          "type": "text",
+          "placeholder": "CLI command (optional)",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "shellPath",
+          "title": "Shell Path",
+          "description": "Optional shell executable path. Defaults to your system shell when empty.",
+          "type": "textfield",
+          "required": false,
+          "placeholder": "/bin/zsh"
+        }
+      ]
     }
   ],
   "dependencies": {
